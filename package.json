@@ -8,7 +8,7 @@
     "skycast": "./bin/skycast.js"
   },
   "scripts": {
-    "start": "node bin/skycast.js",
+    "start": "node init && node bin/skycast.js",
     "test": "node --test"
   },
   "keywords": [
